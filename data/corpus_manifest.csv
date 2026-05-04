@@ -1,0 +1,101 @@
+item_id,series,issue,cover_date,publisher,sequence_id,visible_page_number,image_filename_used_in_study
+pg001,Fantastic Four,6,September 1962,Marvel,3,1,FF006_03.jpg
+pg002,Fantastic Four,6,September 1962,Marvel,4,2,FF006_04.jpg
+pg003,Fantastic Four,6,September 1962,Marvel,5,3,FF006_05.jpg
+pg004,Fantastic Four,6,September 1962,Marvel,6,4,FF006_06.jpg
+pg005,Fantastic Four,6,September 1962,Marvel,7,5,FF006_07.jpg
+pg006,Fantastic Four,6,September 1962,Marvel,8,6,FF006_08.jpg
+pg007,Fantastic Four,6,September 1962,Marvel,10,7,FF006_10.jpg
+pg008,Fantastic Four,6,September 1962,Marvel,11,8,FF006_11.jpg
+pg009,Fantastic Four,6,September 1962,Marvel,12,9,FF006_12.jpg
+pg010,Fantastic Four,6,September 1962,Marvel,29,21,FF006_29.jpg
+pg011,Fantastic Four,53,August 1966,Marvel,9,5,FF053_09.jpg
+pg012,Fantastic Four,53,August 1966,Marvel,10,6,FF053_10.jpg
+pg013,Fantastic Four,53,August 1966,Marvel,11,7,FF053_11.jpg
+pg014,Fantastic Four,53,August 1966,Marvel,12,8,FF053_12.jpg
+pg015,Fantastic Four,53,August 1966,Marvel,14,9,FF053_14.jpg
+pg016,Fantastic Four,53,August 1966,Marvel,15,10,FF053_15.jpg
+pg017,Fantastic Four,53,August 1966,Marvel,16,11,FF053_16.jpg
+pg018,Fantastic Four,53,August 1966,Marvel,17,12,FF053_17.jpg
+pg019,Fantastic Four,53,August 1966,Marvel,18,13,FF053_18.jpg
+pg020,Fantastic Four,53,August 1966,Marvel,20,14,FF053_20.jpg
+pg021,"Superman’s Pal, Jimmy Olsen",141,September 1971,DC,10,10,Jimmy_Olsen_141-10.jpg
+pg022,"Superman’s Pal, Jimmy Olsen",141,September 1971,DC,11,11,Jimmy_Olsen_141-11.jpg
+pg023,"Superman’s Pal, Jimmy Olsen",141,September 1971,DC,13,13,Jimmy_Olsen_141-13.jpg
+pg024,"Superman’s Pal, Jimmy Olsen",141,September 1971,DC,15,15,Jimmy_Olsen_141-15.jpg
+pg025,"Superman’s Pal, Jimmy Olsen",141,September 1971,DC,16,16,Jimmy_Olsen_141-16.jpg
+pg026,"Superman’s Pal, Jimmy Olsen",141,September 1971,DC,17,17,Jimmy_Olsen_141-17.jpg
+pg027,"Superman’s Pal, Jimmy Olsen",141,September 1971,DC,18,18,Jimmy_Olsen_141-18.jpg
+pg028,"Superman’s Pal, Jimmy Olsen",141,September 1971,DC,20,20,Jimmy_Olsen_141-20.jpg
+pg029,"Superman’s Pal, Jimmy Olsen",141,September 1971,DC,21,21,Jimmy_Olsen_141-21.jpg
+pg030,"Superman’s Pal, Jimmy Olsen",141,September 1971,DC,22,22,Jimmy_Olsen_141-22.jpg
+pg031,Journey into Mystery,124,January 1966,Marvel,1,1,Journey_in_to_mystery124-01.jpg
+pg032,Journey into Mystery,124,January 1966,Marvel,2,2,Journey_in_to_mystery124-02.jpg
+pg033,Journey into Mystery,124,January 1966,Marvel,3,3,Journey_in_to_mystery124-03.jpg
+pg034,Journey into Mystery,124,January 1966,Marvel,4,4,Journey_in_to_mystery124-04.jpg
+pg035,Journey into Mystery,124,January 1966,Marvel,5,5,Journey_in_to_mystery124-05.jpg
+pg036,Journey into Mystery,124,January 1966,Marvel,6,6,Journey_in_to_mystery124-06.jpg
+pg037,Journey into Mystery,124,January 1966,Marvel,7,7,Journey_in_to_mystery124-07.jpg
+pg038,Journey into Mystery,124,January 1966,Marvel,8,8,Journey_in_to_mystery124-08.jpg
+pg039,Journey into Mystery,124,January 1966,Marvel,9,9,Journey_in_to_mystery124-09.jpg
+pg040,Journey into Mystery,124,January 1966,Marvel,10,10,Journey_in_to_mystery124-10.jpg
+pg041,The New Gods,5,October-November 1971,DC,13,13,NewGods05-13.jpg
+pg042,The New Gods,5,October-November 1971,DC,14,14,NewGods05-14.jpg
+pg043,The New Gods,5,October-November 1971,DC,15,15,NewGods05-15.jpg
+pg044,The New Gods,5,October-November 1971,DC,16,16,NewGods05-16.jpg
+pg045,The New Gods,5,October-November 1971,DC,17,17,NewGods05-17.jpg
+pg046,The New Gods,5,October-November 1971,DC,18,18,NewGods05-18.jpg
+pg047,The New Gods,5,October-November 1971,DC,19,19,NewGods05-19.jpg
+pg048,The New Gods,5,October-November 1971,DC,20,20,NewGods05-20.jpg
+pg049,The New Gods,5,October-November 1971,DC,21,21,NewGods05-21.jpg
+pg050,The New Gods,5,October-November 1971,DC,22,22,NewGods05-22.jpg
+pg051,Thor,171,December 1969,Marvel,17,11,Thor_171-17.jpg
+pg052,Thor,171,December 1969,Marvel,18,12,Thor_171-18.jpg
+pg053,Thor,171,December 1969,Marvel,19,13,Thor_171-19.jpg
+pg054,Thor,171,December 1969,Marvel,20,14,Thor_171-20.jpg
+pg055,Thor,171,December 1969,Marvel,21,15,Thor_171-21.jpg
+pg056,Thor,171,December 1969,Marvel,23,16,Thor_171-23.jpg
+pg057,Thor,171,December 1969,Marvel,24,17,Thor_171-24.jpg
+pg058,Thor,171,December 1969,Marvel,25,18,Thor_171-25.jpg
+pg059,Thor,171,December 1969,Marvel,28,19,Thor_171-28.jpg
+pg060,Thor,171,December 1969,Marvel,29,20,Thor_171-29.jpg
+pg061,Forever People,5,October-November 1971,DC,12,12,forever_people_05_12.jpg
+pg062,Forever People,5,October-November 1971,DC,13,13,forever_people_05_13.jpg
+pg063,Forever People,5,October-November 1971,DC,14,14,forever_people_05_14.jpg
+pg064,Forever People,5,October-November 1971,DC,15,15,forever_people_05_15.jpg
+pg065,Forever People,5,October-November 1971,DC,16,16,forever_people_05_16.jpg
+pg066,Forever People,5,October-November 1971,DC,17,17,forever_people_05_17.jpg
+pg067,Forever People,5,October-November 1971,DC,18,18,forever_people_05_18.jpg
+pg068,Forever People,5,October-November 1971,DC,19,19,forever_people_05_19.jpg
+pg069,Forever People,5,October-November 1971,DC,20,20,forever_people_05_20.jpg
+pg070,Forever People,5,October-November 1971,DC,21,21,forever_people_05_21.jpg
+pg071,"Kamandi, the Last Boy on Earth",1,October-November 1972,DC,6,7,kamandi_01_pg_06.jpg
+pg072,"Kamandi, the Last Boy on Earth",1,October-November 1972,DC,7,8,kamandi_01_pg_07.jpg
+pg073,"Kamandi, the Last Boy on Earth",1,October-November 1972,DC,8,9,kamandi_01_pg_08.jpg
+pg074,"Kamandi, the Last Boy on Earth",1,October-November 1972,DC,9,10,kamandi_01_pg_09.jpg
+pg075,"Kamandi, the Last Boy on Earth",1,October-November 1972,DC,10,11,kamandi_01_pg_10.jpg
+pg076,"Kamandi, the Last Boy on Earth",1,October-November 1972,DC,11,12,kamandi_01_pg_11.jpg
+pg077,"Kamandi, the Last Boy on Earth",1,October-November 1972,DC,12,13,kamandi_01_pg_12.jpg
+pg078,"Kamandi, the Last Boy on Earth",1,October-November 1972,DC,13,14,kamandi_01_pg_13.jpg
+pg079,"Kamandi, the Last Boy on Earth",1,October-November 1972,DC,14,15,kamandi_01_pg_14.jpg
+pg080,"Kamandi, the Last Boy on Earth",1,October-November 1972,DC,15,16,kamandi_01_pg_15.jpg
+pg081,"Kamandi, the Last Boy on Earth",36,December 1975,DC,9,9,kamandi_36_pg_09.jpg
+pg082,"Kamandi, the Last Boy on Earth",36,December 1975,DC,10,10,kamandi_36_pg_10.jpg
+pg083,"Kamandi, the Last Boy on Earth",36,December 1975,DC,11,11,kamandi_36_pg_11.jpg
+pg084,"Kamandi, the Last Boy on Earth",36,December 1975,DC,12,12,kamandi_36_pg_12.jpg
+pg085,"Kamandi, the Last Boy on Earth",36,December 1975,DC,13,13,kamandi_36_pg_13.jpg
+pg086,"Kamandi, the Last Boy on Earth",36,December 1975,DC,14,14,kamandi_36_pg_14.jpg
+pg087,"Kamandi, the Last Boy on Earth",36,December 1975,DC,15,15,kamandi_36_pg_15.jpg
+pg088,"Kamandi, the Last Boy on Earth",36,December 1975,DC,16,16,kamandi_36_pg_16.jpg
+pg089,"Kamandi, the Last Boy on Earth",36,December 1975,DC,17,17,kamandi_36_pg_17.jpg
+pg090,"Kamandi, the Last Boy on Earth",36,December 1975,DC,18,18,kamandi_36_pg_18.jpg
+pg091,Mister Miracle,12,January-February 1973,DC,13,13,mister_miracle_012-013.jpg
+pg092,Mister Miracle,12,January-February 1973,DC,14,14,mister_miracle_012-014.jpg
+pg093,Mister Miracle,12,January-February 1973,DC,15,15,mister_miracle_012-015.jpg
+pg094,Mister Miracle,12,January-February 1973,DC,16,16,mister_miracle_012-016.jpg
+pg095,Mister Miracle,12,January-February 1973,DC,17,17,mister_miracle_012-017.jpg
+pg096,Mister Miracle,12,January-February 1973,DC,18,18,mister_miracle_012-018.jpg
+pg097,Mister Miracle,12,January-February 1973,DC,19,19,mister_miracle_012-019.jpg
+pg098,Mister Miracle,12,January-February 1973,DC,20,20,mister_miracle_012-020.jpg
+pg099,Mister Miracle,12,January-February 1973,DC,21,21,mister_miracle_012-021.jpg
+pg100,Mister Miracle,12,January-February 1973,DC,22,22,mister_miracle_012-022.jpg

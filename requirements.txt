@@ -1,0 +1,11 @@
+# Python dependencies for the panel-detection and evaluation scripts.
+#
+# detect_panels.py requires OpenCV and NumPy.
+# evaluate_panels.py uses only the Python standard library.
+#
+# The CVAT XML-to-CSV conversion is handled by cvat2csv.xsl. Because that file
+# is XSLT 3.0, run it with an XSLT 3.0 processor such as Saxon; Saxon is not a
+# Python package and is therefore not listed here.
+
+opencv-python>=4.8
+numpy>=1.24

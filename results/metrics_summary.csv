@@ -1,0 +1,11 @@
+metric,value
+Pages evaluated,100
+Gold boxes,472
+Predicted boxes,302
+True positives,299
+False positives,3
+False negatives,173
+Precision,0.9901
+Recall,0.6335
+F1,0.7726
+Page count accuracy,0.2700
